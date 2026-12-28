@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://clearfluecompliance.co.uk/sitemap.xml
